@@ -1,0 +1,405 @@
+(Vinai) minerals@DESKTOP-5NUPH1M:/mnt/c/Users/tuana/Documents/day12_ha-tang-cloud_va_deployment/05-scaling-reliability/production$ docker compose logs agent
+agent-1  | INFO:     Started server process [1]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | INFO:app:Starting instance instance-c5a9c6
+agent-1  | INFO:app:Storage: Redis ✅
+agent-1  | INFO:     Application startup complete.
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-1  | ✅ Connected to Redis
+agent-1  | INFO:     127.0.0.1:35864 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:51258 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:44258 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:57938 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:49702 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:59590 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:43784 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:46014 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:52850 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:44508 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:49838 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:59578 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:35794 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:33966 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:41054 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:50894 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:34058 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:37176 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:43710 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:52324 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:57452 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:52690 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:37144 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:38112 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:39300 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:48914 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:55948 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:52906 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:55364 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:38120 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:33906 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:37526 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:46168 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:59954 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:60360 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:49334 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:59308 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:60324 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:54232 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:54588 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:36656 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:39438 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:49348 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:57664 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:33980 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:40906 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:39914 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:39664 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:57796 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:39908 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:42496 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:58976 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:36852 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:41358 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:49908 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:47824 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:34632 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:50566 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:51828 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:57004 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:35370 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:44134 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:34146 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:50246 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:50766 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:44782 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:42492 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:53740 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:48456 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:53648 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     Shutting down
+agent-1  | INFO:     Waiting for application shutdown.
+agent-1  | INFO:app:Instance instance-c5a9c6 shutting down
+agent-1  | INFO:     Application shutdown complete.
+agent-1  | INFO:     Finished server process [1]
+agent-1  | INFO:     Started server process [1]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | INFO:app:Starting instance instance-c074e6
+agent-1  | INFO:app:Storage: Redis ✅
+agent-1  | INFO:     Application startup complete.
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-1  | ✅ Connected to Redis
+agent-1  | INFO:     127.0.0.1:39616 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:50496 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:54760 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:39824 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:44474 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:51444 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:49344 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:43022 - "POST /ask HTTP/1.1" 404 Not Found
+agent-1  | INFO:     127.0.0.1:49308 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:51436 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:46314 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:45154 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:54214 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:40020 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:59162 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:57610 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:47046 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:57196 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:45406 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:47218 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:49878 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:58380 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:40642 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:42818 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:51684 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:46034 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:42226 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:34814 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:45048 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:43446 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:54536 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:34918 - "POST /chat HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:34918 - "POST /chat HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:34918 - "POST /chat HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:34918 - "POST /chat HTTP/1.1" 422 Unprocessable Entity
+agent-1  | INFO:     127.0.0.1:35668 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:33654 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:40098 - "POST /chat HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:40098 - "POST /chat HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:40098 - "POST /chat HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:53510 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:54272 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:44240 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:46886 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:38488 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:53424 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     Started server process [1]
+agent-3  | INFO:     Waiting for application startup.
+agent-3  | INFO:app:Starting instance instance-41b9e8
+agent-3  | INFO:app:Storage: Redis ✅
+agent-3  | INFO:     Application startup complete.
+agent-3  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-3  | ✅ Connected to Redis
+agent-3  | INFO:     127.0.0.1:35870 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:51272 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:44274 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:48144 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:57950 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:49706 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:59602 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:43798 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:46018 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:52856 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:44524 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:49846 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:59580 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:35806 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:33968 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:41058 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:34074 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:37192 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:43722 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:52332 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:57466 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:52696 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:37156 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:38118 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:39302 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:48930 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:55946 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:52902 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:55360 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:38108 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:33898 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:37536 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:46164 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:59970 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:60356 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:49340 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:59320 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:60328 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:54234 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:54574 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:36658 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:39426 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:49340 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:57666 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:33964 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:40922 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:39896 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:39640 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:57802 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:39894 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:42490 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:58992 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:36838 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:41338 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:49900 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:47806 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:52540 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:50560 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:51824 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:56990 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:35356 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:44122 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:34130 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:50232 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:50752 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:44762 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:42472 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:53730 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:48438 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:53646 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     Shutting down
+agent-3  | INFO:     Waiting for application shutdown.
+agent-3  | INFO:app:Instance instance-41b9e8 shutting down
+agent-3  | INFO:     Application shutdown complete.
+agent-3  | INFO:     Finished server process [1]
+agent-3  | INFO:     Started server process [1]
+agent-3  | INFO:     Waiting for application startup.
+agent-3  | INFO:app:Starting instance instance-f56d52
+agent-3  | INFO:app:Storage: Redis ✅
+agent-3  | INFO:     Application startup complete.
+agent-3  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-3  | ✅ Connected to Redis
+agent-3  | INFO:     127.0.0.1:39624 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:50500 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:54762 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:39826 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:44476 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:51450 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:49354 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:55570 - "POST /ask HTTP/1.1" 404 Not Found
+agent-3  | INFO:     127.0.0.1:49322 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:51440 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:46320 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:45162 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:54216 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:40022 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:59164 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:57622 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:47054 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:57208 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:45416 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:47226 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:49892 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:58390 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:40648 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:42824 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:51688 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:46040 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:42234 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:34828 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:45052 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:58000 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:54544 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:44056 - "POST /chat HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:44056 - "POST /chat HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:44056 - "POST /chat HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:44056 - "POST /chat HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:35682 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:33662 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:53734 - "POST /chat HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:53734 - "POST /chat HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:53734 - "POST /chat HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:53522 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:54288 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:44246 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:46900 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:38494 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:53428 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     Started server process [1]
+agent-2  | INFO:     Waiting for application startup.
+agent-2  | INFO:app:Starting instance instance-0c94e4
+agent-2  | INFO:app:Storage: Redis ✅
+agent-2  | INFO:     Application startup complete.
+agent-2  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-2  | ✅ Connected to Redis
+agent-2  | INFO:     127.0.0.1:35860 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:51242 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:44246 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:57936 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:49696 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:37418 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:59578 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:43772 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:46008 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:52836 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:44492 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:49824 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:59566 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:35784 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:33950 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:41052 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:34044 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:37166 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:43696 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:52318 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:57438 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:52684 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:37128 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:38102 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:39290 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:48902 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:55938 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:50662 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:55356 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:38098 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:33892 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:37516 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:46158 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:59942 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:60346 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:49330 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:59294 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:60318 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:54220 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:54560 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:36646 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:39412 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:49338 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:57648 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:33948 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:40896 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:39898 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:39650 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:57794 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:39900 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:42480 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:58972 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:36848 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:41354 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:49906 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:47818 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:34638 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:50574 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:51836 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:56998 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:35374 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:44126 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:34150 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:50258 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:50754 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:44778 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:42486 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:53746 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:48440 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     Shutting down
+agent-2  | INFO:     Waiting for application shutdown.
+agent-2  | INFO:app:Instance instance-0c94e4 shutting down
+agent-2  | INFO:     Application shutdown complete.
+agent-2  | INFO:     Finished server process [1]
+agent-2  | INFO:     Started server process [1]
+agent-2  | INFO:     Waiting for application startup.
+agent-2  | INFO:app:Starting instance instance-409741
+agent-2  | INFO:app:Storage: Redis ✅
+agent-2  | INFO:     Application startup complete.
+agent-2  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-2  | ✅ Connected to Redis
+agent-2  | INFO:     127.0.0.1:39610 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:50492 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:54754 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:39820 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:44466 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:51430 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:49334 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:42190 - "POST /ask HTTP/1.1" 404 Not Found
+agent-2  | INFO:     127.0.0.1:49304 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:51434 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:46310 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:45140 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:54208 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:40016 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:59148 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:57602 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:47044 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:57192 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:45398 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:47212 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:49868 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:58372 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:40632 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:42806 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:51668 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:46030 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:42214 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:34798 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:45042 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:43434 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:54530 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:45782 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:45782 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:45782 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:39078 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:33648 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:48108 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:48108 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:48108 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:48108 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:53502 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:54270 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:44238 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:46884 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:38478 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     127.0.0.1:53420 - "GET /health HTTP/1.1" 200 OK
